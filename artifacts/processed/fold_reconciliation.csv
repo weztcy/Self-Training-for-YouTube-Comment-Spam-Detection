@@ -1,0 +1,6 @@
+fold,test_video,val_video,train_videos,test_raw,test_final,test_spam,test_nonspam,val_raw,val_dropped_leak,val_final,val_spam,val_nonspam,train_raw,train_dropped_leak,train_no_leak,train_dropped_intra_dup,train_final,train_spam,train_nonspam
+0,Youtube01-Psy,Youtube02-KatyPerry,"Youtube03-LMFAO,Youtube04-Eminem,Youtube05-Shakira",350,350,175,175,350,7,343,169,174,1256,44,1212,276,936,454,482
+1,Youtube02-KatyPerry,Youtube03-LMFAO,"Youtube01-Psy,Youtube04-Eminem,Youtube05-Shakira",350,350,175,175,438,16,422,229,193,1168,90,1078,108,970,491,479
+2,Youtube03-LMFAO,Youtube04-Eminem,"Youtube01-Psy,Youtube02-KatyPerry,Youtube05-Shakira",438,438,236,202,448,38,410,219,191,1070,73,997,67,930,460,470
+3,Youtube04-Eminem,Youtube05-Shakira,"Youtube01-Psy,Youtube02-KatyPerry,Youtube03-LMFAO",448,448,245,203,370,40,330,158,172,1138,149,989,30,959,454,505
+4,Youtube05-Shakira,Youtube01-Psy,"Youtube02-KatyPerry,Youtube03-LMFAO,Youtube04-Eminem",370,370,174,196,350,6,344,169,175,1236,191,1045,59,986,484,502

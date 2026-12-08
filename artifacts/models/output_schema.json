@@ -1,0 +1,41 @@
+{
+  "input": {
+    "field": "text",
+    "type": "string",
+    "min_non_whitespace_chars": 1,
+    "max_chars": 2000
+  },
+  "output": {
+    "predicted_class": {
+      "type": "int",
+      "values": {
+        "0": "Non-Spam",
+        "1": "Spam"
+      }
+    },
+    "predicted_label": {
+      "type": "string",
+      "values": [
+        "Non-Spam",
+        "Spam"
+      ]
+    },
+    "spam_probability": {
+      "type": "float",
+      "range": [
+        0.0,
+        1.0
+      ]
+    },
+    "decision_threshold": {
+      "type": "float",
+      "value": 0.45
+    },
+    "preprocessed_text": {
+      "type": "string"
+    },
+    "masked_text": {
+      "type": "string"
+    }
+  }
+}

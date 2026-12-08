@@ -1,0 +1,6 @@
+file,video_id,display_name,records,spam_count,nonspam_count,sha256,sha256_verified
+Youtube01-Psy.csv,Youtube01-Psy,Psy - Gangnam Style,350,175,175,19797e6c77690e3c8809cfd2853ae7341390636367ba66cf5d4f4083f0b88535,True
+Youtube02-KatyPerry.csv,Youtube02-KatyPerry,Katy Perry - Roar,350,175,175,902c614f8ef24f987d6f614d7e6111aa5160b89a0646b68e007bd6044a3d123b,True
+Youtube03-LMFAO.csv,Youtube03-LMFAO,LMFAO - Party Rock Anthem,438,236,202,702ef589860a1831956f527760a3d9737ef8a07ab36c7de35b92b8898b8c3928,True
+Youtube04-Eminem.csv,Youtube04-Eminem,Eminem - Love The Way You Lie,448,245,203,92f54eb6b22fdf3b7ae85e1f500e5aa7442edd025e504b988a97078756187e76,True
+Youtube05-Shakira.csv,Youtube05-Shakira,Shakira - Waka Waka,370,174,196,1d8ab47b71e8037c51183b2fc62f0591a48a4b54f3a4f5d9d3043113b274e98e,True

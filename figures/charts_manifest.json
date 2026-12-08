@@ -1,0 +1,42 @@
+[
+  {
+    "file": "kelas-per-video.png",
+    "path": "C:/Users/Dimas/Documents/ML/semi-supervised-learning/Self-Training for YouTube Comment Spam Detection/visualizations/kelas-per-video.png",
+    "width_px": 1850,
+    "height_px": 1226,
+    "dpi": 200,
+    "method": "matplotlib.pyplot.savefig (Agg, tight bbox)"
+  },
+  {
+    "file": "f1-anggaran-label.png",
+    "path": "C:/Users/Dimas/Documents/ML/semi-supervised-learning/Self-Training for YouTube Comment Spam Detection/visualizations/f1-anggaran-label.png",
+    "width_px": 2149,
+    "height_px": 1278,
+    "dpi": 200,
+    "method": "matplotlib.pyplot.savefig (Agg, tight bbox)"
+  },
+  {
+    "file": "precision-recall.png",
+    "path": "C:/Users/Dimas/Documents/ML/semi-supervised-learning/Self-Training for YouTube Comment Spam Detection/visualizations/precision-recall.png",
+    "width_px": 1847,
+    "height_px": 1253,
+    "dpi": 200,
+    "method": "matplotlib.pyplot.savefig (Agg, tight bbox)"
+  },
+  {
+    "file": "confusion-matrix.png",
+    "path": "C:/Users/Dimas/Documents/ML/semi-supervised-learning/Self-Training for YouTube Comment Spam Detection/visualizations/confusion-matrix.png",
+    "width_px": 2451,
+    "height_px": 1064,
+    "dpi": 200,
+    "method": "matplotlib.pyplot.savefig (Agg, tight bbox)"
+  },
+  {
+    "file": "cakupan-pseudo-label.png",
+    "path": "C:/Users/Dimas/Documents/ML/semi-supervised-learning/Self-Training for YouTube Comment Spam Detection/visualizations/cakupan-pseudo-label.png",
+    "width_px": 2135,
+    "height_px": 1204,
+    "dpi": 200,
+    "method": "matplotlib.pyplot.savefig (Agg, tight bbox)"
+  }
+]

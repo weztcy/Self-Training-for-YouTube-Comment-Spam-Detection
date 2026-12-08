@@ -1,0 +1,22 @@
+{
+  "project_title": "Self-Training for YouTube Comment Spam Detection",
+  "selected_approach": "self_training",
+  "selection_rationale": "Dipilih berdasarkan rata-rata Spam F1 validasi protokol fold pada anggaran 20% (self_training=0.9221 vs supervised=0.9204), kemudian diambil checkpoint fold 1 (val=Youtube03-LMFAO, test=Youtube02-KatyPerry) seed=123 dengan F1 validasi tertinggi.",
+  "fold": 1,
+  "test_video_heldout": "Youtube02-KatyPerry",
+  "val_video": "Youtube03-LMFAO",
+  "budget": 0.2,
+  "seed": 123,
+  "conf_threshold": 0.8,
+  "decision_threshold": 0.45,
+  "val_spam_f1": 0.9464285714285714,
+  "val_ap": 0.9880312916933175,
+  "regularization_C": 2.0,
+  "pseudo_label_weight": 0.5,
+  "gold_label_weight": 1.0,
+  "max_st_rounds": 3,
+  "checkpoint_files": {
+    "model": "artifacts/models/demo_model.joblib",
+    "vectorizer": "artifacts/models/demo_vectorizer.joblib"
+  }
+}

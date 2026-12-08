@@ -1,0 +1,159 @@
+{
+  "total_records": 1956,
+  "spam_total": 1005,
+  "nonspam_total": 951,
+  "null_counts": {
+    "COMMENT_ID": 0,
+    "AUTHOR": 0,
+    "DATE": 245,
+    "CONTENT": 0,
+    "CLASS": 0
+  },
+  "empty_content_after_clean": 0,
+  "unique_raw_content": 1760,
+  "unique_norm_exact": 1721,
+  "unique_dup_groups": 1618,
+  "multi_row_dup_groups": 96,
+  "multi_row_dup_records": 434,
+  "cross_video_dup_groups": 44,
+  "conflicting_label_dup_groups": 0,
+  "url_total_count": 281,
+  "url_in_spam": 270,
+  "url_in_nonspam": 11,
+  "char_len_overall": {
+    "min": 2,
+    "median": 46.0,
+    "mean": 91.9,
+    "p95": 388.25,
+    "max": 1112
+  },
+  "files_manifest": [
+    {
+      "file": "Youtube01-Psy.csv",
+      "video_id": "Youtube01-Psy",
+      "display_name": "Psy - Gangnam Style",
+      "records": 350,
+      "spam_count": 175,
+      "nonspam_count": 175,
+      "sha256": "19797e6c77690e3c8809cfd2853ae7341390636367ba66cf5d4f4083f0b88535",
+      "sha256_verified": true
+    },
+    {
+      "file": "Youtube02-KatyPerry.csv",
+      "video_id": "Youtube02-KatyPerry",
+      "display_name": "Katy Perry - Roar",
+      "records": 350,
+      "spam_count": 175,
+      "nonspam_count": 175,
+      "sha256": "902c614f8ef24f987d6f614d7e6111aa5160b89a0646b68e007bd6044a3d123b",
+      "sha256_verified": true
+    },
+    {
+      "file": "Youtube03-LMFAO.csv",
+      "video_id": "Youtube03-LMFAO",
+      "display_name": "LMFAO - Party Rock Anthem",
+      "records": 438,
+      "spam_count": 236,
+      "nonspam_count": 202,
+      "sha256": "702ef589860a1831956f527760a3d9737ef8a07ab36c7de35b92b8898b8c3928",
+      "sha256_verified": true
+    },
+    {
+      "file": "Youtube04-Eminem.csv",
+      "video_id": "Youtube04-Eminem",
+      "display_name": "Eminem - Love The Way You Lie",
+      "records": 448,
+      "spam_count": 245,
+      "nonspam_count": 203,
+      "sha256": "92f54eb6b22fdf3b7ae85e1f500e5aa7442edd025e504b988a97078756187e76",
+      "sha256_verified": true
+    },
+    {
+      "file": "Youtube05-Shakira.csv",
+      "video_id": "Youtube05-Shakira",
+      "display_name": "Shakira - Waka Waka",
+      "records": 370,
+      "spam_count": 174,
+      "nonspam_count": 196,
+      "sha256": "1d8ab47b71e8037c51183b2fc62f0591a48a4b54f3a4f5d9d3043113b274e98e",
+      "sha256_verified": true
+    }
+  ],
+  "per_video": [
+    {
+      "video_id": "Youtube01-Psy",
+      "display_name": "Psy - Gangnam Style",
+      "total": 350,
+      "spam": 175,
+      "nonspam": 175,
+      "spam_pct": 50.0,
+      "url_pct": 22.86,
+      "url_spam_pct": 44.0,
+      "url_nonspam_pct": 1.71,
+      "char_len_mean": 84.34,
+      "char_len_median": 60.0,
+      "char_len_p95": 227.75000000000006,
+      "empty_count": 0
+    },
+    {
+      "video_id": "Youtube02-KatyPerry",
+      "display_name": "Katy Perry - Roar",
+      "total": 350,
+      "spam": 175,
+      "nonspam": 175,
+      "spam_pct": 50.0,
+      "url_pct": 29.43,
+      "url_spam_pct": 56.0,
+      "url_nonspam_pct": 2.86,
+      "char_len_mean": 103.62,
+      "char_len_median": 67.5,
+      "char_len_p95": 319.1,
+      "empty_count": 0
+    },
+    {
+      "video_id": "Youtube03-LMFAO",
+      "display_name": "LMFAO - Party Rock Anthem",
+      "total": 438,
+      "spam": 236,
+      "nonspam": 202,
+      "spam_pct": 53.88,
+      "url_pct": 3.88,
+      "url_spam_pct": 5.93,
+      "url_nonspam_pct": 1.49,
+      "char_len_mean": 58.71,
+      "char_len_median": 32.0,
+      "char_len_p95": 207.89999999999986,
+      "empty_count": 0
+    },
+    {
+      "video_id": "Youtube04-Eminem",
+      "display_name": "Eminem - Love The Way You Lie",
+      "total": 448,
+      "spam": 245,
+      "nonspam": 203,
+      "spam_pct": 54.69,
+      "url_pct": 9.6,
+      "url_spam_pct": 17.55,
+      "url_nonspam_pct": 0.0,
+      "char_len_mean": 109.14,
+      "char_len_median": 44.5,
+      "char_len_p95": 452.0,
+      "empty_count": 0
+    },
+    {
+      "video_id": "Youtube05-Shakira",
+      "display_name": "Shakira - Waka Waka",
+      "total": 370,
+      "spam": 174,
+      "nonspam": 196,
+      "spam_pct": 47.03,
+      "url_pct": 10.27,
+      "url_spam_pct": 21.84,
+      "url_nonspam_pct": 0.0,
+      "char_len_mean": 106.38,
+      "char_len_median": 36.5,
+      "char_len_p95": 493.0,
+      "empty_count": 0
+    }
+  ]
+}

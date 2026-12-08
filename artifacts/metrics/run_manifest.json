@@ -1,0 +1,47 @@
+{
+  "duration_seconds": 26.91,
+  "device": "CPU",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "python_version": "3.12.10",
+  "sklearn_version": "1.9.1",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.5.5",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "budgets": [
+    0.1,
+    0.2
+  ],
+  "conf_thresholds": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "decision_thresholds": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "regularization_C": 2.0,
+  "max_st_rounds": 3,
+  "pseudo_label_weight": 0.5,
+  "gold_label_weight": 1.0,
+  "demo_selected": {
+    "approach": "self_training",
+    "fold": 1,
+    "seed": 123,
+    "decision_threshold": 0.45,
+    "conf_threshold": 0.8,
+    "val_spam_f1": 0.9464285714285714
+  }
+}
